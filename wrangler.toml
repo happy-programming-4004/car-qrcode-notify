@@ -5,4 +5,4 @@ compatibility_date = "2024-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "movecar-db"
-database_id = ""  # 替换为你的D1数据库ID
+database_id = "67f3e258-a229-4fcf-b7bf-cde9bffe182d"  # 替换为你的D1数据库ID
